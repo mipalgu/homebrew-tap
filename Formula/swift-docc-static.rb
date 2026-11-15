@@ -1,16 +1,16 @@
 class SwiftDoccStatic < Formula
   desc "Generate static HTML/CSS documentation for Swift packages"
   homepage "https://github.com/mipalgu/swift-docc-static"
-  url "https://github.com/mipalgu/swift-docc-static/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "31f7e5a9131baf212c31f3473934295609ed4bfdf388df1b937d3930186b696e"
+  url "https://github.com/mipalgu/swift-docc-static/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "bcebf1a61ef1fe0f0d47dd8d30260ae634b3645f12bbce7f66a63b04b9735ef7"
   license "Apache-2.0"
   env :std
   head "https://github.com/mipalgu/swift-docc-static.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/mipalgu/swift-docc-static/releases/download/v0.2.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "f89bcbd9f26113d1fefbb91a8fcb8e175974e5d480b3ad6dbbd9bbae7ef6a46d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "b86ad345aa79f04979dc7aa0408447e87d090924d210c36e2c14d951d134dc1b"
+    root_url "https://github.com/mipalgu/swift-docc-static/releases/download/v0.2.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "bb67f26b20e514be15831304be157eaec1d1de76d5f58ccee955ff4656ef122f"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "6baf220b8b64ff94297419c33afa35c0ee76b549e02f1d1725b8df704dad798e"
   end
 
   on_macos do
