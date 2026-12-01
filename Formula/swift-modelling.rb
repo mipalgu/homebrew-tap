@@ -1,20 +1,20 @@
 class SwiftModelling < Formula
   desc "A CLI wrapper for the Swift Modelling Framework (EMF, ATL, MTL)"
   homepage "https://github.com/mipalgu/swift-modelling"
-  url "https://github.com/mipalgu/swift-modelling/archive/refs/tags/v0.8.1.tar.gz"
-  sha256 "2f59534702ec0a18a75cbe06d3663fe6156fd3dc306826d15c74f6d6f349e14f"
+  url "https://github.com/mipalgu/swift-modelling/archive/refs/tags/v0.8.5.tar.gz"
+  sha256 "f6bfe659afccbfc8bddbfc4b7c1d69ca5bd6a387394ba3e6310c9a0ee465322d"
   license any_of: ["BSD-4-Clause", "GPL-2.0-or-later"]
   env :std
   head "https://github.com/mipalgu/swift-modelling.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/mipalgu/swift-modelling/releases/download/v0.8.1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "2caa28600d90c40c0128703d320e559ef9eedf7571a1ca40f3f255554085ea8a"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "cc5776fb82dbb3edacfdef0b099a357e22c2b2c4a20beedb87712ecfa76e32e9"
+    root_url "https://github.com/mipalgu/swift-modelling/releases/download/v0.8.5"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "a807b6356132a65cd8943179d034ebf3f026289d29f4cc840d4b750e5556f3cb"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "41141c067d2428416b6802159e91e9c7f918c9f6f076747769bcffc9c5a1cb1d"
   end
 
   on_macos do
-    depends_on :xcode => ["26.0", :build]
+    depends_on :xcode => ["26.3", :build]
   end
 
   on_linux do
